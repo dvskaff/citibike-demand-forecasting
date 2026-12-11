@@ -17,18 +17,18 @@ itself every month with GitHub Actions, which republishes the dashboard and scor
 The table below is rewritten automatically after every monthly run.
 
 <!-- RESULTS:START -->
-_Last updated 2026-11-10 20:30 UTC · data 2023-01-01 to 2026-10-31 · 165,412,919 rides · 6 backtest folds of 30 days_
+_Last updated 2026-12-11 06:50 UTC · data 2023-01-01 to 2026-11-30 · 169,142,637 rides · 6 backtest folds of 30 days_
 
 | Model | WAPE | MAE (rides/day) | RMSE | Bias |
 |---|---|---|---|---|
-| XGBoost ⭐ | 7.5% | 12,485 | 16,163 | -0.7% |
-| LightGBM (default) | 7.5% | 12,503 | 16,489 | -0.6% |
-| LightGBM (Optuna-tuned) | 7.6% | 12,508 | 16,392 | -1.1% |
-| AutoETS | 15.0% | 24,913 | 33,681 | -2.5% |
-| AutoARIMA | 16.0% | 26,471 | 33,502 | -4.5% |
-| Seasonal naive | 18.5% | 30,699 | 42,568 | -5.5% |
+| LightGBM (Optuna-tuned) ⭐ | 7.4% | 11,892 | 16,209 | +0.3% |
+| XGBoost | 7.7% | 12,329 | 16,122 | -0.1% |
+| LightGBM (default) | 7.8% | 12,501 | 16,631 | -0.1% |
+| AutoARIMA | 17.6% | 28,303 | 37,715 | +1.5% |
+| AutoETS | 17.7% | 28,405 | 39,598 | +3.1% |
+| Seasonal naive | 20.8% | 33,291 | 46,992 | +0.0% |
 
-Conformal intervals on the held-out fold: 80% interval covered 87%, 95% interval covered 100%.
+Conformal intervals on the held-out fold: 80% interval covered 80%, 95% interval covered 93%.
 <!-- RESULTS:END -->
 
 **WAPE** (weighted absolute percentage error) = total absolute error ÷ total rides, so 5% means the forecast
